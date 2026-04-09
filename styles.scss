@@ -1,0 +1,105 @@
+@use 'variables' as *;
+/**=====RESET=====**/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+img{
+    width: 100%;
+}
+/**layout**/
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+.container-small{
+    width: 60%;
+    margin: auto;
+}
+
+.logo{
+    width: 25%;
+}
+
+.menu{
+    width: 40%;
+}
+
+.text{
+    width: 33%;
+    justify-content: center;
+}
+/**typography**/
+*{
+    font-family: 'DM' , sans-serif;
+}
+/**=====HEADER=====**/
+.header-inner{
+    display: $primary-display;
+    flex-direction: $primary-flex-direction;
+    justify-content: $primary-justify-content;
+    align-items: $primary-align-items;
+    margin-bottom: $spacing-header;
+    .menu ul{
+        display: $primary-display;
+        flex-direction: $primary-flex-direction;
+        gap: $menu-gap;
+        a{
+        color: $primary-color;
+        font-size: $secondary-size;
+        }
+    }
+    .secondary-btn{
+        border: $secondary-btn-border;
+        border-radius: $btn-border-radius;
+        padding: $secondary-btn-padding;
+        color: $primary-color;
+        font-size: $secondary-size;
+    }
+}
+/**=====MAIN=====**/
+.hero-inner{
+    display: $primary-display;
+    flex-direction: $secondary-flex-direction;
+    justify-content: $primary-justify-content;
+    align-items: $primary-align-items;
+    .title{
+        font-size: $primary-size;
+        color: $primary-color;
+        text-align: $primary-text-align;
+        margin-bottom: $spacing-title;
+    }
+    .primary-btn{
+        background-color: $primary-btn-background;
+        border-radius: $btn-border-radius;
+        padding: $primary-btn-padding;
+        color: $secondary-color;
+    }
+}
+
+.image-inner{
+    margin: $spacing-img;
+}
+/**=====FOOTER=====**/
+.footer-inner{
+    display: $primary-display;
+    flex-direction: $primary-flex-direction;
+    gap: $menu-gap;
+    .text{
+        color: $third-color;
+        opacity: $opacity-text;
+        font-size: $third-size;
+        justify-content: $primary-justify-content;
+    }
+    .separator{
+        background-color: $separator-color;
+        width: $separator-width;
+        height: $separator-height;
+        opacity: $opacity-text;
+    }
+}

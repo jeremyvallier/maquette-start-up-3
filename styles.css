@@ -1,0 +1,111 @@
+/**=====RESET=====**/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+img {
+  width: 100%;
+}
+
+/**layout**/
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.container-small {
+  width: 60%;
+  margin: auto;
+}
+
+.logo {
+  width: 25%;
+}
+
+.menu {
+  width: 40%;
+}
+
+.text {
+  width: 33%;
+  justify-content: center;
+}
+
+/**typography**/
+* {
+  font-family: "DM", sans-serif;
+}
+
+/**=====HEADER=====**/
+.header-inner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7rem;
+}
+.header-inner .menu ul {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+.header-inner .menu ul a {
+  color: #1E0E62;
+  font-size: 1.3rem;
+}
+.header-inner .secondary-btn {
+  border: 1px solid #151439;
+  border-radius: 25px;
+  padding: 0 2rem;
+  color: #1E0E62;
+  font-size: 1.3rem;
+}
+
+/**=====MAIN=====**/
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-inner .title {
+  font-size: 3.6rem;
+  color: #1E0E62;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.hero-inner .primary-btn {
+  background-color: #25DAC5;
+  border-radius: 25px;
+  padding: 1rem 2rem;
+  color: white;
+}
+
+.image-inner {
+  margin: 5rem auto 5rem auto;
+}
+
+/**=====FOOTER=====**/
+.footer-inner {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+.footer-inner .text {
+  color: #151439;
+  opacity: 40%;
+  font-size: 1.1rem;
+  justify-content: space-between;
+}
+.footer-inner .separator {
+  background-color: #151439;
+  width: 2px;
+  height: 145px;
+  opacity: 40%;
+}
+
+/*# sourceMappingURL=styles.css.map */
